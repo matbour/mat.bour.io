@@ -4,7 +4,7 @@
 # The output is plain files, the same on every CPU, so this stage always runs on
 # the builder's own platform. CI can then build the arm64 image on an x86 runner
 # without emulation: the Caddy stage below only copies files.
-FROM --platform=$BUILDPLATFORM oven/bun:1.4-alpine AS build
+FROM --platform=$BUILDPLATFORM oven/bun:1.5-alpine AS build
 WORKDIR /app
 
 COPY package.json bun.lock ./
